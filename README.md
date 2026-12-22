@@ -27,6 +27,7 @@ A good bug report includes:
   close issues.
 - Labels show a bug's status: `needs-triage` (new), `confirmed` (we've
   reproduced it), `fixed`, `duplicate`, and `wontfix`.
+- Feel free to help us by trying to reproduce this bug and sending a link to the corresponding bug thread to help us confirm and fix bugs!
 - Please search existing issues before reporting — your bug may already be
   tracked. Adding details to an existing thread helps more than a duplicate.
 - Keep reports clean and on-topic: bug reports only, no advertising, no
